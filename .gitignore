@@ -35,3 +35,7 @@ yarn.lock
 # Personal Notes
 notes.txt
 todo.txt
+
+# Python
+__pycache__/
+.pytest_cache/

@@ -1,192 +1,113 @@
-# SharanyaVerse - Premium Portfolio
+<div align="center">
 
-A **premium, futuristic portfolio** website inspired by Apple, Vercel, Linear, and Stripe. Designed to impress recruiters from top tech companies.
+<a href="https://sharamukh27-art.github.io/SharanyaVerse/"><img src="screenshots/intro.webp" alt="A bouncing dot knocks the name SHARANYA into place, it flips to PORTFOLIO, and a portrait forms from thousands of dots" width="100%"></a>
 
-## ✨ Premium Features
+# SharanyaVerse
 
-- **🎨 Premium Design** - Apple-inspired minimalism with Vercel-style dark gradients
-- **✨ Advanced Animations** - Typing effects, counters, particles, and smooth scroll reveals
-- **🌌 Glassmorphism** - Frosted glass cards with backdrop blur
-- **🎯 Interactive Elements** - Cursor glow, scroll progress, back-to-top, status badges
-- **📊 Animated Statistics** - Real-time counters for projects, technologies, and commits
-- **🚀 Project Showcase** - Dual-action overlay, status badges, and tech stack tags
-- **💻 Skills Display** - Animated progress bars with icon-based cards
-- **📱 Mobile Perfection** - Touch-optimized responsive design
-- **⚡ Performance Optimized** - 60fps animations with Intersection Observer
-- **🎭 Dynamic Hero** - Gradient blobs, floating particles, and typing animation
+**The portfolio of Sharanya Mukherjee: software developer in AI, security and Android.**<br>
+You can attack a network, send an SOS through a phone mesh, and type into the terminal.
 
-## 🛠️ Technologies Used
+### [Open the live site](https://sharamukh27-art.github.io/SharanyaVerse/)
 
-- **HTML5** - Semantic markup with accessibility
-- **CSS3** - Grid, Flexbox, Custom Properties, Backdrop Filters, Gradients, Animations
-- **JavaScript (ES6+)** - Intersection Observer API, RAF, DOM manipulation
-- **Font Awesome 6** - Premium icons
-- **Design Inspired By** - Apple, Vercel, Linear.app, Stripe
+[LinkedIn](https://www.linkedin.com/in/sharanya-mukherjee-535896326) · [GitHub](https://github.com/sharamukh27-art) · [sharamukh27@gmail.com](mailto:sharamukh27@gmail.com)
 
-## 📁 Project Structure
+![JavaScript](https://img.shields.io/badge/JavaScript-no%20framework-f3efa0?style=flat-square&labelColor=050606)
+![WebGL](https://img.shields.io/badge/WebGL-custom%20shaders-8fd3ff?style=flat-square&labelColor=050606)
+![three.js](https://img.shields.io/badge/three.js-r128-ff8a5c?style=flat-square&labelColor=050606)
+![Build step](https://img.shields.io/badge/build%20step-none-a8e06c?style=flat-square&labelColor=050606)
 
-```
-SharanyaVerse/
-│
-├── index.html          # Main HTML file
-├── style.css           # All styles and animations
-├── script.js           # Interactive functionality
-│
-├── assets/
-│   ├── images/         # Profile photo, project screenshots
-│   ├── icons/          # Custom icons (if any)
-│   └── resume/         # Your resume PDF
-│
-├── screenshots/        # Website screenshots for documentation
-└── README.md          # This file
-```
-
-## 🚀 Getting Started
-
-### Prerequisites
-
-- A modern web browser (Chrome, Firefox, Safari, Edge)
-- Basic understanding of HTML/CSS/JS (for customization)
-
-### Installation
-
-1. **Clone or download this repository**
-   ```bash
-   cd SharanyaVerse
-   ```
-
-2. **Add your assets**
-   - Place your profile photo as `assets/images/profile.jpg`
-   - Add project screenshots to `assets/images/`
-   - Save your resume as `assets/resume/Sharanya_Mukherjee_Resume.pdf`
-
-3. **Customize content**
-   - Open `index.html` and update:
-     - Your name, bio, and descriptions
-     - Project details and GitHub links
-     - Contact information (email, GitHub, LinkedIn)
-   
-4. **Open in browser**
-   - Simply open `index.html` in your browser
-   - Or use a local server:
-     ```bash
-     python -m http.server 8000
-     # or
-     npx serve
-     ```
-
-## 🎨 Customization Guide
-
-### Colors
-
-Edit CSS variables in `style.css`:
-
-```css
-:root {
-    --primary-color: #3498db;      /* Main blue */
-    --secondary-color: #2980b9;    /* Darker blue */
-    --accent-color: #00d4ff;       /* Bright cyan */
-    --bg-dark: #0a0a0f;            /* Background */
-    --text-primary: #ffffff;       /* Main text */
-}
-```
-
-### Content
-
-1. **Personal Info** - Edit text in HTML sections
-2. **Projects** - Update project cards with your work
-3. **Skills** - Add/remove skill cards as needed
-4. **Social Links** - Replace placeholder URLs with yours
-
-### Adding New Projects
-
-Copy and paste this structure in the projects section:
-
-```html
-<div class="project-card">
-    <div class="project-image">
-        <img src="assets/images/your-project.jpg" alt="Project Name">
-        <div class="project-overlay">
-            <a href="github-link" class="project-link" target="_blank">
-                <i class="fab fa-github"></i>
-            </a>
-        </div>
-    </div>
-    <div class="project-content">
-        <h3>Your Project Name</h3>
-        <p>Project description goes here.</p>
-        <div class="project-tags">
-            <span class="tag">Tech 1</span>
-            <span class="tag">Tech 2</span>
-        </div>
-        <a href="github-link" class="btn btn-small" target="_blank">View on GitHub</a>
-    </div>
 </div>
+
+## Take the tour
+
+| | |
+|:--:|:--:|
+| ![Portrait made of dots behind the word PORTFOLIO](screenshots/hero.jpg)<br>**A portrait in dots.** It turns with your cursor. Click it for a shockwave. | ![Portrait on a pixel grid beside a short introduction](screenshots/intro.jpg)<br>**A grid that bends.** Big pixels sharpen into a photo as you scroll. |
+| ![Terminal showing a text portrait, with an eye and wireframe hands](screenshots/terminal.jpg)<br>**A terminal that answers.** Try `face`, `stack` or `theme glacier`. | ![Curved project screen for ResQMesh](screenshots/work.jpg)<br>**Curved project screens.** Each one opens a project. |
+| ![3D flight through a server corridor](screenshots/flight.jpg)<br>**A 3D flight** from C to Kotlin to Python. | ![Red night lane with contact links](screenshots/contact.jpg)<br>**A Kolkata night lane** where you can say hello. |
+
+<details>
+<summary><b>See it on a phone</b></summary>
+<br>
+
+![Four phone screens of the portfolio](screenshots/mobile.jpg)
+
+</details>
+
+## Projects you can play with
+
+### AI Cyber Digital Twin
+
+![Attack path crossing a company network, with each step marked as seen or missed](screenshots/demo-digital-twin.jpg)
+
+A safe copy of a company network. Attack it, see which defence failed, and prove the fix before touching the real thing.
+
+- Six attack scenarios mapped to MITRE ATT&CK techniques, on a 25-device sample company
+- The same network, scenario and seed always give the same result
+- Every suggested fix is tested on a sandbox copy and checked for regressions
+- AI explanations are checked against the findings and can only cite sources they were given
+
+The demo on the site replays recorded output from this simulator. **Built with** Python, FastAPI, MongoDB, NetworkX and ChromaDB. **[Read the code](Desktop/DIGITAL%20TWIN/backend)**
+
+<details>
+<summary><b>Run its test suite</b> (601 tests)</summary>
+
+```bash
+cd "Desktop/DIGITAL TWIN/backend"
+pip install -r requirements-dev.txt
+python -m pytest
 ```
 
-## 🌐 Deployment
+</details>
 
-### Deploy on Vercel (Recommended)
+### ResQMesh
 
-1. Push your code to GitHub
-2. Go to [vercel.com](https://vercel.com)
-3. Import your repository
-4. Deploy with one click!
+![Thirty phones linked by short range radio, with an SOS spreading between them](screenshots/demo-resqmesh.jpg)
 
-### Deploy on GitHub Pages
+An Android app, in active development, that carries SOS messages from phone to phone over Bluetooth LE and Wi-Fi Direct when there is no signal. **Built with** Kotlin, Jetpack Compose, Hilt and Room. **[Read the code](https://github.com/sharamukh27-art/ResQMesh)**
 
-1. Push to GitHub
-2. Go to repository Settings → Pages
-3. Select main branch as source
-4. Your site will be live at `https://yourusername.github.io/SharanyaVerse`
+### Student Result System
 
-### Deploy on Netlify
+![Report card with sliders for five subjects](screenshots/demo-report-card.jpg)
 
-1. Drag and drop the folder to [netlify.com](https://netlify.com)
-2. Or connect your GitHub repository
-3. Site deploys automatically!
+A C99 program that stores, ranks and reports student results, with input validation, automatic saving and dated backups. **[Read the code](https://github.com/sharamukh27-art/student-result-management-system)**
 
-## 📝 To-Do / Future Enhancements
+**Also on the site:** a MUN Conference Platform (HTML, CSS, JavaScript) and Emotion Detection (Python, OpenCV, TensorFlow).
 
-- [ ] Add actual project screenshots
-- [ ] Update GitHub repository links
-- [ ] Create and add resume PDF
-- [ ] Add LinkedIn profile URL
-- [ ] Add contact form with backend
-- [ ] Implement blog section
-- [ ] Add project detail pages
-- [ ] Integrate analytics (Google Analytics)
-- [ ] Add dark/light mode toggle
-- [ ] Create custom 404 page
+## How the site works
 
-## 🐛 Known Issues
+| Part | What happens |
+|---|---|
+| Dotted portrait | One 440px image stores light, depth and natural grey in its red, green and blue channels. A WebGL shader turns it into dots and moves them all on the GPU. |
+| Pixel grid | Canvas 2D redraws each cell with its corners pushed away from the pointer. |
+| Attack demo | Recorded simulator runs, before and after changing one security control. |
+| Mesh demo | Follows the app's rules: forward each message once, and spend one hop each time. |
+| 3D flight | three.js instanced meshes, driven by scroll position. |
 
-- Profile image uses placeholder until you add your own
-- Project links are placeholders until updated
-- Resume download requires PDF in correct location
+Animation is switched off for visitors who ask their device for reduced motion.
 
-## 📄 Browser Support
+## Run it locally
 
-- ✅ Chrome/Edge 90+ (Recommended)
-- ✅ Firefox 88+
-- ✅ Safari 14+
-- ✅ Mobile browsers (iOS Safari, Chrome Mobile)
-- ⚠️ Glassmorphism effects require modern browser support
+```bash
+git clone https://github.com/sharamukh27-art/SharanyaVerse.git
+cd SharanyaVerse
+python3 -m http.server 8000
+```
 
-## 📧 Contact
+Then open <http://localhost:8000>.
 
-Feel free to reach out if you have questions or suggestions!
+```
+index.html            page and styles
+assets/js/app.js      animation, terminal and demos
+assets/js/data.js     simulator runs and the portrait map
+screenshots/          images in this README
+Desktop/DIGITAL TWIN  the digital twin backend
+archive/              version 1 of this site and its notes
+```
 
-- **Email**: your.email@example.com
-- **GitHub**: [@yourusername](https://github.com/yourusername)
-- **LinkedIn**: [Your Name](https://linkedin.com/in/yourusername)
+<div align="center">
+<br>
 
-## 📜 License
+**Building something interesting? [Say hello](mailto:sharamukh27@gmail.com).**
 
-This project is open source and available under the [MIT License](LICENSE).
-
----
-
-**Built with 💙 by Sharanya Mukherjee**
-
-*Last updated: July 2026*
+</div>
